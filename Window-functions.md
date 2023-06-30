@@ -1,0 +1,1 @@
+[ClickHouse: window functions from scratch](https://medium.com/geekculture/clickhouse-windows-functions-from-scratch-c1a993ffaa74)
